@@ -14,6 +14,7 @@ import Payment from "../Pages/Dashboard/MyParcels/Payment/Payment";
 import PaymentSuccess from "../Pages/Dashboard/MyParcels/Payment/PaymentSuccess";
 import PaymentCanceled from "../Pages/Dashboard/MyParcels/Payment/PaymentCanceled";
 import PaymentHistory from "../Pages/Dashboard/MyParcels/Payment/PaymentHistory"; // ✅ Import
+import ApproveRiders from "../Pages/Dashboard/ApproveRiders/ApproveRiders";
 
 export const router = createBrowserRouter([
   {
@@ -65,6 +66,7 @@ export const router = createBrowserRouter([
       { path: "payment/:parcelId", Component: Payment },
       { path: "payment-success", Component: PaymentSuccess },
       { path: "payment-canceled", Component: PaymentCanceled },
+      { path: "approve-riders", Component: ApproveRiders },
       
       // ✅ NEW Payment History Route
       { path: "payment-history", Component: PaymentHistory },

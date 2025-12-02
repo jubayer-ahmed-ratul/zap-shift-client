@@ -78,6 +78,10 @@ const DashboardLayout = () => {
             <li>
               <NavLink to="/dashboard/payment-history">Payment History</NavLink>
             </li>
+            {/* Payment History */}
+            <li>
+              <NavLink to="/dashboard/approve-riders">Riders Approval</NavLink>
+            </li>
 
             {/* Settings */}
             <li>
