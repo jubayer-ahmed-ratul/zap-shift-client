@@ -1,7 +1,9 @@
 import React from "react";
 import { Link, NavLink, Outlet } from "react-router";
+import useRole from "../hooks/useRole";
 
 const DashboardLayout = () => {
+  const {role}=useRole();
   return (
     <div className="drawer lg:drawer-open">
       <input id="my-drawer-4" type="checkbox" className="drawer-toggle" />
@@ -78,10 +80,20 @@ const DashboardLayout = () => {
             <li>
               <NavLink to="/dashboard/payment-history">Payment History</NavLink>
             </li>
-            {/* Payment History */}
+            {
+            role ==='admin' && <>
+            {/* rider approval */}
             <li>
               <NavLink to="/dashboard/approve-riders">Riders Approval</NavLink>
             </li>
+            {/* user management */}
+            <li>
+              <NavLink to="/dashboard/users-management">Users Management</NavLink>
+            </li>
+            
+          </>
+            }
+            
 
             {/* Settings */}
             <li>
